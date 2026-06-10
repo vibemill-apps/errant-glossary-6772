@@ -16,7 +16,7 @@ export default function DashboardPage() {
   }, [filter]);
 
   return (
-    <div className="min-h-screen bg-slate-1000 text-slate-200 p-6">
+    <div className="min-h-screen bg-slate-900 text-slate-200 p-6">
       {/* Header */}
       <header className="flex items-center justify-between mb-6">
         <div>
