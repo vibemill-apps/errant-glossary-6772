@@ -87,3 +87,4 @@ export const newsItems: NewsItem[] = [
     category: 'politics',
   },
 ];
+// idk
